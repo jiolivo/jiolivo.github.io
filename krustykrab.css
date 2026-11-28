@@ -52,6 +52,27 @@ main h2 {
     height: 400px;
     background-image: url(Krusty\ krab.jpg);
     background-repeat: no-repeat;
-    background-size: cover; 
+    background-size: contain; 
     background-position: center;
+}
+footer {
+    width: 100%;
+    text-align: center;
+    background-color: #db2020;
+    padding: 15px;
+}
+.employees {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 70%;
+    margin: 30px auto;
+}
+.employees img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+.employee-description {
+    max-width: 500px;
 }
